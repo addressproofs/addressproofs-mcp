@@ -1,0 +1,39 @@
+{
+	"name": "@addressproofs/mcp",
+	"version": "0.1.0",
+	"description": "MCP server for integrating AddressProofs (self-hosted address ownership proofs) into a VASP's systems.",
+	"license": "Apache-2.0",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/addressproofs/addressproofs-mcp.git"
+	},
+	"homepage": "https://addressproofs.com/docs/mcp",
+	"bugs": {
+		"url": "https://github.com/addressproofs/addressproofs-mcp/issues"
+	},
+	"type": "module",
+	"bin": {
+		"addressproofs-mcp": "dist/index.js"
+	},
+	"files": [
+		"dist",
+		"README.md"
+	],
+	"engines": {
+		"node": ">=20"
+	},
+	"scripts": {
+		"build": "tsc -p tsconfig.json",
+		"start": "node dist/index.js",
+		"test": "vitest run"
+	},
+	"dependencies": {
+		"@modelcontextprotocol/sdk": "^1.32.2",
+		"zod": "^4.0.0"
+	},
+	"devDependencies": {
+		"@types/node": "^24.0.0",
+		"typescript": "^6.0.3",
+		"vitest": "^4.0.0"
+	}
+}
