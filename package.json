@@ -25,15 +25,20 @@
 	"scripts": {
 		"build": "tsc -p tsconfig.json",
 		"start": "node dist/index.js",
-		"test": "vitest run"
+		"test": "vitest run",
+		"security:check": "npm audit --package-lock-only --include=dev --audit-level=low && npm ci --include=dev --ignore-scripts --no-audit && npm audit signatures --include=dev",
+		"prepublishOnly": "npm run security:check && npm run build && npm test"
 	},
 	"dependencies": {
-		"@modelcontextprotocol/sdk": "^1.32.2",
-		"zod": "^4.0.0"
+		"@modelcontextprotocol/sdk": "1.32.2",
+		"zod": "4.6.7"
 	},
 	"devDependencies": {
-		"@types/node": "^24.0.0",
-		"typescript": "^6.0.3",
-		"vitest": "^4.0.0"
+		"@types/node": "24.19.5",
+		"typescript": "6.0.3",
+		"vitest": "4.1.12"
+	},
+	"allowScripts": {
+		"fsevents": false
 	}
 }

@@ -77,7 +77,7 @@ Leave the key out to use only the integration-help tools.
 ## Develop
 
 ```sh
-npm install && npm run build && npm test
+npm run prepublishOnly
 claude mcp add addressproofs -e ADDRESSPROOFS_API_KEY=ap_live_… -- node "$PWD/dist/index.js"
 ```
 
