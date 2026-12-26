@@ -12,7 +12,7 @@ import {
 import { type AddressProofsClient, ApiError } from "./client.js";
 import { LANGUAGES, snippet, TASKS } from "./snippets.js";
 
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";
 
 const json = (value: unknown) => ({
 	content: [{ type: "text" as const, text: JSON.stringify(value, null, 2) }],

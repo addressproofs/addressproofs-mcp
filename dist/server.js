@@ -7,7 +7,7 @@ import { z } from "zod";
 import { checkEvidenceBundle, checkWebhookSignature, } from "./checks.js";
 import { ApiError } from "./client.js";
 import { LANGUAGES, snippet, TASKS } from "./snippets.js";
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";
 const json = (value) => ({
     content: [{ type: "text", text: JSON.stringify(value, null, 2) }],
 });

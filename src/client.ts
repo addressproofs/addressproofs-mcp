@@ -44,7 +44,7 @@ export class AddressProofsClient {
 					Authorization: `Bearer ${this.cfg.apiKey}`,
 					Accept: "application/json",
 					...(body !== undefined ? { "Content-Type": "application/json" } : {}),
-					"User-Agent": "addressproofs-mcp/0.1.0",
+					"User-Agent": "addressproofs-mcp/0.1.1",
 				},
 				body: body !== undefined ? JSON.stringify(body) : undefined,
 				signal: AbortSignal.timeout(20_000),
